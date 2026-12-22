@@ -6,6 +6,7 @@ import './sections/hero.css';
 import './sections/como.css';
 import './sections/frentes.css';
 import './sections/cases.css';
+import './sections/nicho.css';
 import './sections/numeros.css';
 import './sections/comecar.css';
 import './sections/final.css';

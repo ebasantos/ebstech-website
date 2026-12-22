@@ -1,0 +1,9 @@
+/* PARA CORRETORES E IMOBILIÁRIAS: os quatro serviços juntos, com a chave em pontilhado */
+.nicho { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 5vw, 90px); align-items: center; padding-block: 12vh; }
+.nicho .lead { margin-top: 26px; }
+.nicho__lista { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 44px 0 40px; }
+.nicho__item { padding-top: 18px; border-top: 1px solid var(--line); }
+.nicho__item p { color: var(--ink-2); margin-top: 6px; max-width: 22em; text-wrap: pretty; }
+.obj--chave { width: 100%; }
+@media (max-width: 900px) { .nicho { grid-template-columns: minmax(0, 1fr); gap: 40px; } .obj--chave { width: 78%; margin: 0 auto; } }
+@media (max-width: 520px) { .nicho__lista { grid-template-columns: 1fr; gap: 20px; } }

@@ -15,8 +15,8 @@ import { desenhaMarca } from '../marca.js';
 const CELL_CSS = 2;
 const PATH_N = 512;
 // objetos que o fluxo contorna (os pontos rareiam e somem sobre eles, como sobre o texto)
-const AVOID_OBJ = new Set(['conversa', 'olho', 'camera', 'marca', 'lua']);
-const KEEP = '.eyebrow, .h2, .lead, .prompt, .step, .cap, .servico__txt, .obra, .stat, .plan, .final__title, .final__ctas, .hero__foot > *, .hero__scroll, .foot__cols, .foot__word, .foot__legal';
+const AVOID_OBJ = new Set(['conversa', 'olho', 'camera', 'marca', 'chave', 'lua']);
+const KEEP = '.eyebrow, .h2, .lead, .prompt, .step, .cap, .servico__txt, .obra, .nicho__item, .nicho .btn, .stat, .plan, .final__title, .final__ctas, .hero__foot > *, .hero__scroll, .foot__cols, .foot__word, .foot__legal';
 
 // tom: [piso, ganho, gama]; dis: quanto o lado de entrada se desfaz; f: profundidade; edge: esmaecimento
 const CONF = {
@@ -34,7 +34,8 @@ const CONF = {
   moneyup: { src: '/img/t-moneyup.webp', tone: [0.04, 1.05, 1.05], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
   ilha: { src: '/img/t-ilha.webp', tone: [0.04, 1.15, 0.9], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
   cruz: { src: '/img/t-cruz.webp', tone: [0.03, 1.0, 1.1], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
-  argola: { src: '/img/t-argola.webp', tone: [0.03, 1.1, 1.0], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
+  estetoscopio: { src: '/img/t-estetoscopio.webp', tone: [0.03, 1.1, 1.0], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
+  chave: { src: '/img/o-chave.webp', tone: [0.03, 1.1, 1.0], dis: 0.35, edge: 0.05, f: 0.94 },
   lua: { src: '/img/o-lua.webp', tone: [0.05, 1.2, 1.0], dis: 0.8, edge: 0.08, f: 0.82 },
   fechamento: { src: '/img/fechamento.webp', tone: [0.03, 1.25, 1.05], dis: 0.2, edge: 0.04, f: 1, fadeB: 0.3 },
 };
@@ -251,7 +252,7 @@ export function createWorld({ reduced = false, src = (u) => u } = {}) {
     }
     byKey.maos.dir = [-bdir[0], -bdir[1]];
     byKey.fechamento.dir = [0, -1];
-    for (const k of ['imovel', 'dente', 'edugi', 'bidu', 'nata', 'moneyup', 'ilha', 'cruz', 'argola']) byKey[k].dir = [0.35, 0.94];
+    for (const k of ['imovel', 'dente', 'edugi', 'bidu', 'nata', 'moneyup', 'ilha', 'cruz', 'estetoscopio']) byKey[k].dir = [0.35, 0.94];
 
     // âncoras da cabeça: centro do objeto no centro da tela ↔ comprimento no caminho
     const maxS = Math.max(document.documentElement.scrollHeight - vh, 1);
