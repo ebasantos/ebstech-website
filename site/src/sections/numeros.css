@@ -1,0 +1,6 @@
+.numeros { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 6vw, 110px); align-items: center; padding-block: 14vh; }
+.obj--lua { width: 86%; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 34px 28px; margin-top: 48px; }
+.stat { padding-top: 18px; border-top: 1px solid var(--line); }
+.stat dt { font-size: clamp(3rem, 4.6vw, 4.5rem); line-height: 1; letter-spacing: -0.04em; } .stat dd { color: var(--ink-2); margin-top: 10px; max-width: 15em; text-wrap: pretty; }
+@media (max-width: 760px) { .numeros { grid-template-columns: minmax(0, 1fr); gap: 48px; } .obj--lua { margin: 0 auto; width: 78%; } .stats { gap: 28px 18px; } }

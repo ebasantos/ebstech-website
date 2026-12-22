@@ -1,0 +1,18 @@
+.como { padding-top: 20vh; padding-bottom: 12vh; }
+.como__grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); gap: 56px clamp(24px, 3vw, 56px); align-items: center; }
+.como .h2 { white-space: nowrap; }
+.prompt { margin-top: 44px; max-width: 480px; padding: 20px; border-radius: var(--r-card); border: 1px solid rgba(255,255,255,.22); background: linear-gradient(rgba(24,24,24,.9), rgba(8,8,8,.9)); }
+.prompt__label { font-size: var(--t-micro); font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.prompt__field { font-size: 1.25rem; line-height: 1.4; min-height: 2.8em; margin-top: 10px; }
+.prompt__caret { display: inline-block; width: .5em; height: 1.05em; background: #fff; vertical-align: -0.16em; margin-left: 2px; animation: pisca 1s steps(2, jump-none) infinite; }
+@keyframes pisca { from { opacity: 1; } to { opacity: 0; } }
+.prompt__bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.prompt__status { font-size: var(--t-small); color: var(--ink-2); }
+.prompt__go { display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 14px; border-radius: var(--r-btn); background: #fff; color: #000; font-weight: 500; font-size: var(--t-small); transition: scale .16s, opacity .3s; }
+.prompt__go svg { width: 14px; } .prompt__go.is-press { scale: .94; } .is-busy .prompt__go { opacity: .5; }
+.como__b { position: relative; } .obj--conversa { width: 100%; }
+.como__b .cap { text-align: center; margin-top: 34px; }
+.steps { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 4vh; }
+.step { display: grid; grid-template-columns: 44px 1fr; padding-top: 20px; border-top: 1px solid var(--line); }
+.step b { font-weight: 400; color: var(--ink-3); font-size: var(--t-small); line-height: 1.65; } .step p { color: var(--ink-2); margin-top: 6px; max-width: 24em; text-wrap: pretty; }
+@media (max-width: 900px) { .como__grid { grid-template-columns: minmax(0, 1fr); gap: 36px; } .steps { grid-template-columns: 1fr; gap: 22px; } .como { padding-top: 14vh; } .prompt { max-width: none; margin-top: 32px; } }

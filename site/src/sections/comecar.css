@@ -1,0 +1,11 @@
+.comecar { padding-block: 14vh; text-align: center; }
+.comecar .eyebrow { justify-content: center; } .comecar .lead { margin: 26px auto 0; }
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; max-width: 1120px; margin: 7vh auto 0; text-align: left; }
+.plan { display: flex; flex-direction: column; padding: 28px 26px 26px; border-radius: var(--r-card); border: 1px solid rgba(255,255,255,.2); background: linear-gradient(rgba(22,22,22,.9), rgba(6,6,6,.9)); }
+.plan--on { border-color: rgba(255,255,255,.72); }
+.plan__v { font-size: clamp(2.2rem, 3.2vw, 3rem); line-height: 1.05; letter-spacing: -0.04em; margin-top: 18px; }
+.plan__v small { display: block; font-size: var(--t-small); letter-spacing: 0; color: var(--ink-3); margin-top: 8px; line-height: 1.4; }
+.plan ul { display: grid; gap: 12px; margin: 28px 0 32px; color: var(--ink-2); }
+.plan li { display: grid; grid-template-columns: 5px 1fr; gap: 12px; } .plan li::before { content: ''; width: 5px; height: 5px; background: #fff; margin-top: .6em; }
+.plan .btn { margin-top: auto; }
+@media (max-width: 900px) { .plans { grid-template-columns: 1fr; max-width: 520px; } }

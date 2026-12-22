@@ -1,0 +1,26 @@
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html, body { background: #000; overflow-x: clip; }
+html { -webkit-text-size-adjust: 100%; }
+body { font: 400 1rem/1.5 var(--font); color: #fff; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; padding: 0; }
+::selection { background: var(--violeta); color: #fff; }
+:focus-visible { outline: 2px solid var(--lilas); outline-offset: 3px; }
+.world { position: fixed; left: 0; top: 0; width: 100%; height: 100vh; height: 100lvh; z-index: 0; pointer-events: none; display: block; }
+main, .foot { position: relative; z-index: 2; }
+main > section:not(.hero):not(.final) { max-width: calc(var(--maxw) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); scroll-margin-top: 40px; }
+em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+h3 { font-weight: 500; font-size: 1.125rem; line-height: 1.3; letter-spacing: -0.01em; }
+.h2 { font-weight: 400; font-size: var(--t-h2); line-height: 0.98; letter-spacing: -0.04em; }
+.lead { color: var(--ink-2); font-size: 1.0625rem; max-width: 27em; text-wrap: pretty; }
+.cap { color: var(--ink-3); font-size: var(--t-small); }
+/* a trilha com o nó na ponta, tirada do símbolo da EBS */
+.eyebrow { display: flex; align-items: center; gap: 10px; font-size: var(--t-small); font-weight: 500; margin-bottom: 22px; }
+.eyebrow::before { content: ''; width: 18px; height: 6px; background: linear-gradient(#fff, #fff) 0 50% / 12px 2px no-repeat, linear-gradient(#fff, #fff) 100% 0 / 6px 6px no-repeat; }
+.line-mask { display: block; overflow: clip; padding: 0.12em 0.04em 0.22em; margin: -0.12em -0.04em -0.22em; }
+.line-mask > span { display: block; }
+.obj { position: relative; pointer-events: none; }
+.is-loading .nav, .is-loading .hero__foot { opacity: 0; }
+.hero__title:not(.is-gl) { color: #fff; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
