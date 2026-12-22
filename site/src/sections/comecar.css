@@ -8,4 +8,5 @@
 .plan ul { display: grid; gap: 12px; margin: 28px 0 32px; color: var(--ink-2); }
 .plan li { display: grid; grid-template-columns: 5px 1fr; gap: 12px; } .plan li::before { content: ''; width: 5px; height: 5px; background: #fff; margin-top: .6em; }
 .plan .btn { margin-top: auto; }
-@media (max-width: 900px) { .plans { grid-template-columns: 1fr; max-width: 520px; } }
+@media (max-width: 1000px) { .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 680px) { .plans { grid-template-columns: 1fr; max-width: 520px; } }

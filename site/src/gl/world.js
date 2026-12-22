@@ -29,6 +29,7 @@ const CONF = {
   imovel: { src: '/img/t-imovel.webp', tone: [0.04, 1.1, 1.05], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
   dente: { src: '/img/t-dente.webp', tone: [0.03, 1.1, 1.0], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
   edugi: { src: '/img/t-edugi.webp', tone: [0.05, 1.1, 1.05], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
+  ingo: { src: '/img/t-ingo.webp', tone: [0.04, 1.1, 1.05], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
   bidu: { src: '/img/t-bidu.webp', tone: [0.04, 1.1, 1.05], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
   nata: { src: '/img/t-nata.webp', tone: [0.05, 1.1, 1.0], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
   moneyup: { src: '/img/t-moneyup.webp', tone: [0.04, 1.05, 1.05], dis: 0.3, edge: 0.04, f: 1, fit: 'contain' },
@@ -252,7 +253,7 @@ export function createWorld({ reduced = false, src = (u) => u } = {}) {
     }
     byKey.maos.dir = [-bdir[0], -bdir[1]];
     byKey.fechamento.dir = [0, -1];
-    for (const k of ['imovel', 'dente', 'edugi', 'bidu', 'nata', 'moneyup', 'ilha', 'cruz', 'estetoscopio']) byKey[k].dir = [0.35, 0.94];
+    for (const k of ['imovel', 'dente', 'edugi', 'ingo', 'bidu', 'nata', 'moneyup', 'ilha', 'cruz', 'estetoscopio']) byKey[k].dir = [0.35, 0.94];
 
     // âncoras da cabeça: centro do objeto no centro da tela ↔ comprimento no caminho
     const maxS = Math.max(document.documentElement.scrollHeight - vh, 1);
