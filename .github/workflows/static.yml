@@ -1,10 +1,8 @@
-# Compila site/ (Vite) e publica no GitHub Pages (ebstech.app.br)
+# Reserva, só manual. A publicação normal é ./site/publicar.sh (branch gh-pages).
+# Para voltar a usar este fluxo: Settings > Pages > Source: GitHub Actions.
 name: Deploy do site no Pages
 
 on:
-  push:
-    branches: ["master"]
-    paths: ["site/**", ".github/workflows/static.yml"]
   workflow_dispatch:
 
 permissions:
